@@ -1,6 +1,6 @@
-## Interface: 16001
+## Interface: 16001, 11509
 ## Title: PlantCook
-## Version: v1.0
+## Version: v1.1
 ## Author: bunaventure
 ## Notes: Replace the cooking profession icon
 ## Category: User Interface
