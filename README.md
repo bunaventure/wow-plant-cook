@@ -1,4 +1,4 @@
-# plant-cook
+# wow-plant-cook
 
 https://www.curseforge.com/wow/addons/plantcook
 
